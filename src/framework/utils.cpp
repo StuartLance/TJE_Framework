@@ -129,6 +129,11 @@ Vector2 getDesktopSize( int display_index )
 }
 
 
+float getTextWidth(const std::string& text, float scale)
+{
+	return stb_easy_font_width((char*)text.c_str()) * scale;
+}
+
 bool drawText(float x, float y, std::string text, Vector3 c, float scale )
 {
 	static char buffer[99999]; // ~500 chars

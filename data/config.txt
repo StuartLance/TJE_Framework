@@ -1,0 +1,13 @@
+# JAILBREAK 3D gameplay tuning (key value)
+lives 3
+pebbles_per_level 3
+player_speed 3.6
+sprint_speed 6.5
+stamina_max 2.0
+stamina_regen 0.6
+guard_speed 2.0
+guard_chase_speed 4.6
+view_range 9
+view_angle 38
+noise_radius 7
+pebble_noise_radius 9

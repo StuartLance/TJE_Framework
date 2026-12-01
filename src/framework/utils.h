@@ -17,6 +17,7 @@ bool readFile(const std::string& filename, std::string& content);
 //generic purposes fuctions
 void drawGrid();
 bool drawText(float x, float y, std::string text, Vector3 c, float scale = 1);
+float getTextWidth(const std::string& text, float scale = 1); //width in pixels of a drawText call
 
 // ease functions
 double easeInCubic(double t);
